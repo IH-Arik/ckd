@@ -11,10 +11,19 @@ Usage:
     python src/main.py evaluate --model model.pkl --test-data test.csv
 """
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import argparse
 import sys
 import os
 from pathlib import Path
+
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 
 # Add src to path for imports
 sys.path.insert(0, str(Path(__file__).parent))
